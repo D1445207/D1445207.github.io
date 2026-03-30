@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>經典五子棋</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>經典五子棋</h1>
+        <p class="instruction">玩法說明：黑白雙方輪流落子，先在橫、豎、或斜方向連成 5 子者獲勝！</p>
+
+        <div class="status-panel">
+            <h2 id="status-text">目前輪到：<span id="current-player" class="black-turn">黑子</span></h2>
+            <button id="restart-btn" onclick="initGame()">重新開始遊戲</button>
+        </div>
+
+        <div id="board"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
